@@ -30,4 +30,4 @@ A empresa pode **exportar** seus dados em até 30 dias após o cancelamento. Dep
 
 ## 6. Dúvidas
 
-comercial@rangeltech.net · WhatsApp +55 62 98561-3482.
+comercial@rangeltech.net · WhatsApp +55 62 99967-1998.

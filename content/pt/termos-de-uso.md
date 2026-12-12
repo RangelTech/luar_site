@@ -72,4 +72,4 @@ Estes Termos seguem as leis do Brasil. Fica eleito o foro da comarca de **Goiân
 
 ## 16. Contato
 
-comercial@rangeltech.net · WhatsApp +55 62 98561-3482.
+comercial@rangeltech.net · WhatsApp +55 62 99967-1998.

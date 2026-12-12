@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parent.parent
 CONTENT = ROOT / "content"
 PUBLIC = ROOT / "public"
 
-WHATSAPP = "5562985613482"
+WHATSAPP = "5562999671998"
 EMAIL = "comercial@rangeltech.net"
 SITE = "https://luar.rangeltech.net"
 
@@ -175,7 +175,7 @@ def page(lang: str, fname: str, route: str, label: str) -> None:
 </div>
 <footer><div class="in">
 <div><strong>LUAR</strong><br>Rangel Tecnologia e Informação Ltda · CNPJ 65.505.647/0001-10<br>Av. Rio Grande do Sul, 343, sala 03, Setor Campinas, Goiânia/GO · CEP 74.520-070</div>
-<div><strong>{foot_h}</strong><br><a href="mailto:{EMAIL}">{EMAIL}</a><br><a href="https://wa.me/{WHATSAPP}">WhatsApp +55 62 98561-3482</a><br><a href="/">{home}</a></div>
+<div><strong>{foot_h}</strong><br><a href="mailto:{EMAIL}">{EMAIL}</a><br><a href="https://wa.me/{WHATSAPP}">WhatsApp +55 62 99967-1998</a><br><a href="/">{home}</a></div>
 </div></footer>
 </body>
 </html>
